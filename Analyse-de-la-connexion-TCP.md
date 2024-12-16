@@ -35,7 +35,7 @@ La connexion TCP se ferme via l'échange de paquets **FIN** et **ACK** pour indi
 
 ## 5. Capture annotée
 
-[Screenshot TCP](https://github.com/mugino-poply/admin_trace_perso_couche_transport/blob/main/Capture%20d%E2%80%99e%CC%81cran%202024-12-16%20a%CC%80%2011.31.09.png)
+![](https://github.com/mugino-poply/admin_trace_perso_couche_transport/blob/main/Capture%20d%E2%80%99e%CC%81cran%202024-12-16%20a%CC%80%2011.31.09.png)
 
 **Commentaires** :
 - Le paquet est un **ACK pur** (aucune donnée utilisateur).  
