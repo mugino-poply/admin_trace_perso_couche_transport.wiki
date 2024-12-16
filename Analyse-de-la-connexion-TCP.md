@@ -34,7 +34,7 @@ La connexion TCP se ferme via l'échange de paquets **FIN** et **ACK** pour indi
 ---
 
 ## 5. Capture annotée
-![Screenshot TCP](Capture d’écran 2024-12-16 à 11.31.09.png)
+[Screenshot TCP](Capture d’écran 2024-12-16 à 11.31.09.png)
 
 **Commentaires** :
 - Le paquet est un **ACK pur** (aucune donnée utilisateur).  
